@@ -4,6 +4,12 @@ Visual Tutor AI is a physics learning app that combines interactive PhET simulat
 
 The project currently focuses on electromagnetic induction and Faraday's Law, but the backend is structured to detect simulation-specific topics and provide contextual tutoring.
 
+## Live Demo
+
+- **Frontend (AWS S3):** http://visual-tutor-ai-physics.s3-website.ap-south-1.amazonaws.com
+- **Backend API (AWS Elastic Beanstalk):** http://visualtutorai-env.eba-2gf3fan7.ap-southeast-2.elasticbeanstalk.com
+  - Health check: http://visualtutorai-env.eba-2gf3fan7.ap-southeast-2.elasticbeanstalk.com/health
+
 ## Overview
 
 This project contains two main parts:
